@@ -1,0 +1,83 @@
+<script lang="ts">
+	import type { MusicEntry } from '#lib';
+	import type { Action } from 'svelte/action';
+
+	interface Props {
+		entry: MusicEntry;
+    initialLoaded: boolean
+	}
+
+	const { entry, initialLoaded = false }: Props = $props();
+	let placeholder = $state(!initialLoaded);
+	let refState = $state({ didObserve: false, at: 0 });
+
+	const lazy: Action<HTMLDivElement> = (el) => {
+		let timeouts: ReturnType<typeof setTimeout>[] = [];
+		const io = new IntersectionObserver(
+			(ents) => {
+				for (const ent of ents) {
+					if (ent.target !== el) continue;
+
+					refState.didObserve = ent.isIntersecting;
+					refState.at = Date.now();
+					console.log({ ...refState }, entry.name);
+					const timeout = setTimeout(() => {
+						timeouts = timeouts.filter((t) => t !== timeout);
+						if (refState.at < 1000) return;
+						placeholder = placeholder && !refState.didObserve;
+					}, 1125);
+					timeouts.push(timeout);
+				}
+			},
+			{ threshold: [0] }
+		);
+		io.observe(el);
+		return {
+			destroy: () => {
+				for (const timeout of timeouts) {
+					clearTimeout(timeout);
+				}
+				io.disconnect();
+			}
+		};
+	};
+</script>
+
+{#snippet loader(loading: boolean)}
+	<div role="status" class="absolute top-0 right-0 bottom-0 left-0" class:animate-pulse={loading}>
+		<div
+			class="m-4 p-4 text-neutral-400 w-max inline-flex items-center flex-col justify-center rounded-2xl bg-neutral-700 font-bold"
+		>
+    {#if loading}
+			<div>Loading...</div>
+			<div class="text-sm">(bandcamp can take a while)</div>
+      {:else}
+			<div>Waiting to load</div>
+      {/if}
+		</div>
+	</div>
+{/snippet}
+
+<div class="flex w-full flex-col" use:lazy>
+	{#if placeholder}
+		<div class="relative mb-4 flex h-30 w-32 items-center pl-16">
+			{@render loader(false)}
+		</div>
+	{:else}
+		<div class="relative mb-4 flex h-30 w-full items-center justify-center">
+			{@render loader(true)}
+			<iframe
+				title="Example track from {entry.name}"
+				style="border: 0; width: 100%; height: 120px; z-index: 10;"
+				seamless
+				src={entry.example}
+			></iframe>
+		</div>
+	{/if}
+	<div class="mb-4 text-2xl font-bold uppercase">
+		{entry.name}
+	</div>
+	<div class="mb-8 text-xl uppercase">
+		{entry.tags.join(', ')}
+	</div>
+</div>

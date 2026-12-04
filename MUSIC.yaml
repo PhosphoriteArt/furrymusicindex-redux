@@ -1,0 +1,1423 @@
+# ok since all the data on the site was all uppercase I'm gonna just
+# force everything to uppercase on the website
+- name: JUNE LALONDE
+  tags:
+    - ALT ROCK
+    - INDIE POP
+    - ALTERNATIVE
+    - ELECTRONICA
+  example: https://bandcamp.com/EmbeddedPlayer/album=2511578394/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ACLOUDYSKYE
+  tags:
+    - INDIE ROCK
+    - INDIE POP
+    - INDIETRONICA
+    - POST ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=3177613337/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: THE GEKKER
+  tags:
+    - ELECTRONIC
+    - ALTERNATIVE
+    - ELECTRONICA
+  example: https://bandcamp.com/EmbeddedPlayer/album=3907550234/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LASTDREAMOFHOME
+  tags:
+    - EMO
+    - BOTANICA
+    - PETALCORE
+    - HYPEREMO
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/track=1143015146/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DEER IN HEADLIGHTS
+  tags:
+    - EMO
+    - MIDWEST EMO
+    - CHAMBER POP
+    - PROGRESSIVE ROCK
+    - SLACKER ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2634290882/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: THIS IS THE GLASSHOUSE
+  tags:
+    - INDIE ROCK
+    - POST HARDCORE
+    - POST PUNK
+    - POST ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=17630757/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LAZYPINES
+  tags:
+    - FOLK
+    - INDIE FOLK
+    - INDIE ROCK
+    - INDIE POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3480791986/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: TITLE IT YOURSELF
+  tags:
+    - BEDROOM POP
+    - EMO
+    - SLACKER ROCK
+    - EXPERIMENTAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=815916213/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ♥
+  tags:
+    - GOJII
+  example: https://bandcamp.com/EmbeddedPlayer/album=771676896/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LULAMOON
+  tags:
+    - HIP HOP
+    - RAP
+    - BOOM BAP
+    - LOFI
+  example: https://bandcamp.com/EmbeddedPlayer/album=1854046561/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: AS SEAS EXHALE
+  tags:
+    - AMBIENT
+    - POST ROCK
+    - DRONE
+    - NEOCLASSICAL
+    - IDM
+  example: https://bandcamp.com/EmbeddedPlayer/album=263480489/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MY DEEP REST
+  tags:
+    - POST ROCK
+    - POST METAL
+    - SHOEGAZE
+    - NOISE ROCK
+    - EXPERIMENTAL
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=1698670197/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: $LEAZY EZ
+  tags:
+    - RNB
+    - HIP-HOP
+    - RAP
+  example: https://embed.music.apple.com/us/album/puppy-brained-x3-ep/6809469878
+- name: RYANGREENBLUE
+  tags:
+    - INDIE ROCK
+    - ALT ROCK
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/track=3353506314/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PEPOEKE
+  tags:
+    - ELECTRONIC
+    - DRUM AND BASS
+    - BREAKS
+    - JUNGLE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1701053733/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MAMMALFRIEND
+  tags:
+    - ELECTRONIC
+    - FOLK
+    - SINGER-SONGWRITER
+    - BEDROOM
+  example: https://bandcamp.com/EmbeddedPlayer/album=1114454247/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SOUL REMISSION
+  tags:
+    - METALCORE
+    - METAL
+    - HARDCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1158444392/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BLADE OF PHANES
+  tags:
+    - METALCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=3465960885/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: KEEP IT TOGETHER
+  tags:
+    - ALTERNATIVE
+    - INDIE ROCK
+    - BEDROOM ROCK
+    - INDIE FOLK
+  example: https://bandcamp.com/EmbeddedPlayer/album=4173521357/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ANTHEMICS
+  tags:
+    - MULTIGENRE
+    - ALTERNATIVE
+    - CHILLOUT
+    - ELECTRONIC
+    - AMBIENT
+    - DOWNTEMPO
+    - AMBIENT POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=1568548465/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LEVIATHAN CRVX
+  tags:
+    - ELECTRONIC
+    - DARK AMBIENT
+    - WITCH HOUSE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2782475931/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FRRN
+  tags:
+    - AMBIENT
+    - ELECTRONIC
+    - DRONE
+  example: https://bandcamp.com/EmbeddedPlayer/album=788002798/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ARRYTH
+  tags:
+    - ELECTRONIC
+    - EDM
+    - HOUSE
+    - DARIACORE
+    - TECHNO
+    - BREAKBEAT
+  example: https://bandcamp.com/EmbeddedPlayer/album=868273722/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SAMLRC
+  tags:
+    - ROCK
+    - SLACKER ROCK
+    - POST ROCK
+    - SHOEGAZE
+    - POST METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=1595447873/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MIDWEST, POST DEATH
+  tags:
+    - ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2668043271/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: JAYLAFLAME
+  tags:
+    - HIP-HOP
+    - RAP
+    - CLOUD RAP
+    - ALTERNATIVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=820640045/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: NOISE ARTIFACT
+  tags:
+    - ELECTRONIC
+    - ELECTRONICA
+    - INDIETRONICA
+    - SYNTHPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2839841878/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: GABUISLOST
+  tags:
+    - ALTERNATIVE
+    - BEDROOM POP
+    - HIP-HOP
+    - NOISE ROCK
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=1157534220/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: GLOOMY DOG
+  tags:
+    - ELECTRONIC
+    - POP
+    - BEDROOM POP
+    - SLOWCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=665927349/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SAOIRSE DREAM
+  tags:
+    - ALTERNATIVE
+    - EMO
+    - 5TH WAVE EMO
+    - BIT POP
+    - EMOTRONICA
+    - INDIE ROCK
+    - HYPERPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2480593455/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LIM3SLUSH
+  tags:
+    - LOFI
+    - CHILLHOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=442136388/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PLUREL
+  tags:
+    - ELECTRONIC
+    - ELECTRONICA
+    - DOWNTEMPO
+  example: https://bandcamp.com/EmbeddedPlayer/album=314972160/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ASH ASTRAL
+  tags:
+    - ELECTRONIC
+    - EDM
+    - DRUM AND BASS
+    - COLOR BASS
+    - DRUMSTEP
+  example: https://bandcamp.com/EmbeddedPlayer/track=2410822712/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FISH EAT CAT
+  tags:
+    - INDIE ROCK
+    - ROCK
+    - FOLK
+    - INDIE FOLK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1159332939/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: COBALT RABBIT
+  tags:
+    - ELECTRONIC
+    - DOWNTEMPO
+    - AMBIENT
+    - TRIPHOP
+    - IDM
+    - CHILLOUT
+  example: https://bandcamp.com/EmbeddedPlayer/album=953552073/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ZENNY
+  tags:
+    - RNB
+    - SOUL
+  example: https://embed.music.apple.com/au/album/see-through-deluxe/1847660446
+- name: FIRST TO BE CULLED
+  tags:
+    - METAL
+    - METALCORE
+    - BLACKENED DEATHCORE
+    - DEATHCORE
+    - SYMPHONIC METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=2749393620/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: (UN)FAMILIAR.
+  tags:
+    - ELECTRONIC
+    - EDM
+    - IDM
+    - INDIETRONICA
+    - EXPERIMENTAL HIP-HOP
+    - BREAKCORE
+    - DUBSTEP
+  example: https://bandcamp.com/EmbeddedPlayer/album=171927513/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DEERXING
+  tags:
+    - ALTERNATIVE
+    - EXPERIMENTAL
+    - CHAMBER POP
+    - INDIETRONICA
+    - INDIE POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2457850201/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SPRING SILVER
+  tags:
+    - ALTERNATIVE
+    - DANCE PUNK
+    - SHOEGAZE
+    - POST HARDCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2665791540/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: COBALT BLOOM
+  tags:
+    - ELECTRONIC
+    - DOWNTEMPO
+    - UKG
+    - FUTURE GARAGE
+    - NEOCLASSICAL
+    - AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/album=2870596311/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BUNITUIN
+  tags:
+    - ORCHESTRAL
+    - CLASSICAL
+    - SYMPHONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=824069460/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: RSKO
+  tags:
+    - ELECTRONIC
+    - GARAGE
+    - HOUSE
+    - GARAGE HOUSE
+    - 2-STEP
+  example: https://bandcamp.com/EmbeddedPlayer/album=523210559/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: XAEV
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=1742624611/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CAN OF BLISS
+  tags:
+    - ELECTRONIC
+    - HYPER POP
+    - POP PUNK
+    - ALTERNATIVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1312686614/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DIESELSAURUS
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/track=1458185864/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: HORSE CLUB
+  tags:
+    - ALTERNATIVE
+    - ALT COUNTRY
+    - BEDROOM POP
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=293918761/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DOGLANTIC
+  tags:
+    - ALTERNATIVE
+    - BEDROOM POP
+    - INDIE POP
+    - INDIE FOLK
+    - INDIE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2684570904/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BLACK MAJIC
+  tags:
+    - HIP-HOP
+    - RAP
+    - RNB
+  example: https://bandcamp.com/EmbeddedPlayer/album=3454418953/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: EVERENDER
+  tags:
+    - EASYCORE
+    - POP PUNK
+    - EMO
+    - EMO POP
+    - POST HARDCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1552740837/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SLEEPING RABBITS
+  tags:
+    - SASSCORE
+    - MATHCORE
+    - SHOEGAZE
+    - POST METAL
+    - DOOMGAZE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2290255951/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PLASMA CUTTER
+  tags:
+    - BITPUNK
+    - DIGITAL FUSION
+    - POP PUNK
+    - EMO
+    - CHIPTUNE
+    - BITPOP
+    - GARAGE ROCK
+    - POST HARDCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2933535215/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FLY TO THE NIGHT
+  tags:
+    - ELECTRONIC
+    - EDM
+    - DUBSTEP
+    - DOWNTEMPO
+    - TRAP
+    - WAVE
+    - HOUSE
+  example: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2221183124&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true
+- name: WORLDWIDEWOLF
+  tags:
+    - ELECTRONIC
+    - EDM
+  example: https://bandcamp.com/EmbeddedPlayer/album=1582982959/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FLOWER.PUPPY
+  tags:
+    - ALTERNATIVE
+    - MATHROCK
+    - INDIE ROCK
+    - INDIE POP
+    - BEDROOM POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3502365176/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PABLO MORSEHEART
+  tags:
+    - ALTERNATIVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=908369769/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: KENDALL :3
+  tags:
+    - POP
+    - INDIETRONICA
+    - ALT POP
+    - ELECTROPOP
+    - ART ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=755838961/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: RHODEKILL
+  tags:
+    - ALTERNATIVE
+    - NOISE POP
+    - NOISE ROCK
+    - POST HYPERPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=1544901376/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: RUSSELBUCK
+  tags:
+    - ELECTRONIC
+    - POP
+    - HYPERPOP
+    - DARIACORE
+    - HAPPY HARDCORE
+    - JERSEY CLUB
+  example: https://bandcamp.com/EmbeddedPlayer/album=4233934530/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: EMIL KJ
+  tags:
+    - Ø
+  example: https://bandcamp.com/EmbeddedPlayer/album=386101774/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LAMPING
+  tags:
+    - ELECTRONIC
+    - AMBIENT
+    - DOWNTEMPO
+    - CHILLOUT
+  example: https://bandcamp.com/EmbeddedPlayer/album=1475165935/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CHOCOFRIENDS
+  tags:
+    - ALTERNATIVE
+    - ALT POP
+    - BEDROOM POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3802172169/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SIXWING
+  tags:
+    - ELECTRONIC
+    - DIGICORE
+    - HAPPY HARDCORE
+    - HYPERPOP
+    - HIP-HOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=1054262997/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SCUTTLEFUZZ
+  tags:
+    - POP
+    - ELECTRONIC
+    - BEDROOM POP
+    - INDIE POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=440879677/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DOEFRIENDS
+  tags:
+    - EMO
+    - CHIPTUNE
+    - BITPOP
+    - ALTERNATIVE ROCK
+    - NOISE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=3407234978/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: POLYANA
+  tags:
+    - E
+  example: https://bandcamp.com/EmbeddedPlayer/album=1387039072/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CYSTEKE
+  tags:
+    - ELECTRONIC
+    - METAL
+    - NU METAL
+    - HARDCORE
+    - METALCORE
+    - NU METALCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=3248607302/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: IKH KHORIG
+  tags:
+    - METALCORE
+    - BEATDOWN
+    - HARDCORE
+    - METAL
+  example: https://bandcamp.com/EmbeddedPlayer/track=3861024265/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ASHLEY NINELIVES
+  tags:
+    - ALTERNATIVE
+    - GLITCH POP
+    - IDM
+    - INDIETRONICA
+    - SYNTHPOP
+    - INDIE ROCK
+    - BEDROOM POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3503193056/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ARRANGING EVINN
+  tags:
+    - FOLK
+    - INDIE FOLK
+    - ALTERNATIVE
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3988878553/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: HOSH A GO-GO
+  tags:
+    - ALTERNATIVE
+    - BEDROOM POP
+    - NEW WAVE
+    - SYNTHPOP
+  example: https://bandcamp.com/EmbeddedPlayer/track=2698008701/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BUCKY!
+  tags:
+    - ELECTRONIC
+    - PUNK
+    - EMO
+  example: https://bandcamp.com/EmbeddedPlayer/album=2660471288/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BIT DEPTH
+  tags:
+    - INDIE ROCK
+    - SLOWCORE
+    - CHAMBER POP
+    - ROCK
+    - FOLK ROCK
+    - POWER POP
+    - SLACKER ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1552251484/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: VULPIC
+  tags:
+    - ELECTRONIC
+    - DRUM AND BASS
+    - ELECTRONICA
+    - JUNGLE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1422080532/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FORESTBATHER
+  tags:
+    - INDIE FOLK
+    - INDIE ROCK
+    - FOLK ROCK
+    - AMERICANA
+    - ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2039224769/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DOGG.KNNL
+  tags:
+    - HIP-HOP
+    - RAP
+    - BOOM BAP
+    - TRAP
+  example: https://bandcamp.com/EmbeddedPlayer/album=514802353/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SHIFALA
+  tags:
+    - ELECTRONIC
+    - EXPERIEMENTAL
+    - CHILLWAVE
+    - VAPORWAVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=481620215/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BANDIT HEELER DEATH CULT
+  tags:
+    - ELECTRONIC
+    - HOUSE
+    - FILTER HOUSE
+  example: https://bandcamp.com/EmbeddedPlayer/track=529580427/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: UNCERTAIN
+  tags:
+    - DARK AMBIENT
+    - DRONE
+    - DUNGEON SYNTH
+  example: https://bandcamp.com/EmbeddedPlayer/album=1713471699/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LIZZY'S PERSONAL ARMY
+  tags:
+    - ALTERNATIVE
+    - INDIE ROCK
+    - HYPERPOP
+    - NOISE ROCK
+    - POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2928188117/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ILYSM
+  tags:
+    - RAP
+    - HIP-HOP
+    - DIGICORE
+    - ELECTRONIC
+    - HYPERPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3950841206/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PENT UP PUP
+  tags:
+    - POP
+    - ELECTROPOP
+    - HYPERPOP
+    - INDIETRONICA
+  example: https://bandcamp.com/EmbeddedPlayer/album=593763204/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FRIENDS WITHOUT FACES
+  tags:
+    - POP
+    - INDIE POP
+    - ELECTRONIC
+    - INDIE ROCK
+    - HYPERPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3055219229/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: A FOX NAMED COYOTE
+  tags:
+    - ROCK
+    - ACOUSTIC
+    - POP PUNK
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=921903728/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: KELBIN
+  tags:
+    - ELECTRONIC
+    - UKG
+    - DEEP HOUSE
+    - HOUSE
+    - IDM
+    - DOWNTEMPO
+  example: https://bandcamp.com/EmbeddedPlayer/album=767052446/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: TRASH MODJO
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3010449540/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: IGITUR
+  tags:
+    - ALTERNATIVE
+    - BEDROOM POP
+    - SYNTHPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2792589402/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BISCUIT
+  tags:
+    - METAL
+    - METALCORE
+    - NU METAL
+    - NU METALCORE
+    - PROGRESSIVE METALCORE
+    - DEATHCORE
+  example: https://bandcamp.com/EmbeddedPlayer/track=2939824587/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: TENKITSUNE
+  tags:
+    - ELECTRONIC
+    - FUTURE BASS
+    - DUBSTEP
+    - HOUSE
+    - POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=817803931/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: A CONTROLLED BURN
+  tags:
+    - EXPERIMENTAL
+    - FOLK
+    - INDIE FOLK
+    - INDIE ROCK
+    - NOISE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=296882910/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DOGBATH
+  tags:
+    - LOFI
+    - ELECTRONIC ROCK
+    - INDIE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=3335183363/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FRIEND HELL
+  tags:
+    - FOLK
+    - GRUNGE
+    - INDIE POP
+    - BEDROOM ROCK
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=2546302315/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FRAXIOM
+  tags:
+    - HYPERPOP
+    - HIP-HOP
+    - POP
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3148500847/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: H.OGG
+  tags:
+    - ELECTRONIC
+    - BREAKCORE
+    - IDM
+    - JUNGLE
+    - EXPERIMENTAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=1646542231/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: TONYA SONG
+  tags:
+    - FOLK ROCK
+    - POP
+    - ORCHESTRAL
+    - FOLK
+  example: https://bandcamp.com/EmbeddedPlayer/track=1729182345/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CTRLKITTY
+  tags:
+    - RAP
+    - HIP HOP
+    - BEDROOM RAP
+  example: https://bandcamp.com/EmbeddedPlayer/album=1494421061/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LOLLIE
+  tags:
+    - ELECTRONIC
+    - DISCO HOUSE
+    - FILTER HOUSE
+    - FRENCH HOUSE
+  example: https://bandcamp.com/EmbeddedPlayer/album=273140890/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MASM
+  tags:
+    - POP
+    - INDIE POP
+    - INDUSTRIAL
+    - IDM
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=1844671851/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PASSENGERPRINCESS
+  tags:
+    - ELECTRONIC
+    - POP
+    - HYPERPOP
+    - DANCE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1441974917/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SANFEAR
+  tags:
+    - E
+  example: https://bandcamp.com/EmbeddedPlayer/album=3724548221/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CHIMERA CHIMERA!
+  tags:
+    - ELECTRONIC
+    - CHILLHOP
+    - TRIPHOP
+    - BREAKBEAT
+    - LOFI
+  example: https://bandcamp.com/EmbeddedPlayer/album=3764695419/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CARTER C
+  tags:
+    - EMO
+    - POP PUNK
+    - INDIE ROCK
+    - NOISE POP
+    - TWEE POP
+    - POWER POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=4213526200/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CV4
+  tags:
+    - LOFI
+    - DOWNTEMPO
+    - CHILLOUT
+    - ELECTRONIC
+    - NEOCLASSICAL
+    - ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=295632606/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CHEAP THRILL
+  tags:
+    - ELECTRONIC
+    - RIDDIM
+    - DUBSTEP
+    - TEAROUT
+    - EDM
+  example: https://bandcamp.com/EmbeddedPlayer/album=2689001247/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DRAZ
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=1275214079/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SOR★彡
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=678802919/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LLEWELYN
+  tags: []
+  example: https://bandcamp.com/EmbeddedPlayer/album=1927557801/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: GOODNIGHT GIRL
+  tags:
+    - ELECTRONIC
+    - DOWNTEMPO
+    - CHILLOUT
+    - IDM
+  example: https://bandcamp.com/EmbeddedPlayer/album=1160382124/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: WOLFMAGIC
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/track=189650144/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: THRASH PANDA
+  tags:
+    - NERD ROCK
+    - NERDCORE
+    - PUNK
+    - ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1075137202/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: HYENABLOOD
+  tags:
+    - MULTIGENRE
+    - AMBIENT
+    - POST ROCK
+    - INDIE FOLK
+    - METALCORE
+    - INDIE ROCK
+    - POST HARDCORE
+    - ORCHESTRAL
+    - LOFI
+    - METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=1497973066/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: WATER GUN WATER GUN SKY ATTACK
+  tags:
+    - EXPERIMENTAL
+    - IDM
+    - PROC GEN
+    - ART ROCK
+    - POST PUNK
+    - GLITCH ROCK
+    - POST PUNK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1372579869/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MOOCHIE
+  tags:
+    - DIGITAL FUSION
+    - EXPERIMENTAL
+    - BREAKCORE
+    - EDM
+  example: https://bandcamp.com/EmbeddedPlayer/album=2722202344/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: HUSHPUPPY
+  tags:
+    - ELECTRONIC
+    - EDM
+    - JERSEY CLUB
+  example: https://bandcamp.com/EmbeddedPlayer/track=3213342314/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FOX AMOORE
+  tags:
+    - ORCHESTRAL
+    - CLASSICAL
+    - NEW AGE
+    - NEOCLASSICAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=505875652/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: CRITTERTHING
+  tags:
+    - ROCK
+    - INDIE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1587215849/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BAŁTYK
+  tags:
+    - INDIE FOLK
+    - BEDROOM POP
+    - SLACKER ROCK
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=1666870345/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ROWAN BAILEY
+  tags:
+    - ELECTRONIC
+    - RETRO
+    - HARD TECHNO
+    - TECHNO
+    - METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=3572929670/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LABIRHIN
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=1276273432/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: WOLFEARS
+  tags:
+    - FOLK
+    - PUNK
+    - POP
+    - ART ROCK
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=909317993/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LIFE ON THE ISLAND
+  tags:
+    - EMO
+    - ALTERNATIVE
+    - GARAGE ROCK
+    - MIDWEST EMO
+    - TWEE POP
+    - POP PUNK
+    - INDIE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2357587036/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: COVAHR
+  tags:
+    - ORCHESTRAL
+    - SOUNDTRACK
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3193159715/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ASH♞
+  tags:
+    - ELECTRONIC
+    - HOUSE
+    - FRENCH HOUSE
+    - ELECTRO
+  example: https://bandcamp.com/EmbeddedPlayer/album=3780514350/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: E ROYALE
+  tags:
+    - ALTERNATIVE
+    - ROCK
+    - INDIE ROCK
+    - POP PUNK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2304620528/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FURRY LOSER
+  tags:
+    - ALTERNATIVE
+    - ROCK
+    - INDIE ROCK
+    - ALT ROCK
+    - ALT POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=650045227/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: RICCO HARVER
+  tags:
+    - ELECTRONIC
+    - EDM
+    - HOUSE
+    - DUBSTEP
+    - JUKE
+    - FOOTWORK
+  example: https://bandcamp.com/EmbeddedPlayer/album=4073772428/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SEBRIS
+  tags:
+    - ELECTRONIC
+    - EDM
+  example: https://bandcamp.com/EmbeddedPlayer/album=2544398716/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: RETRI
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3203857210/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BRICK ZELTNER
+  tags:
+    - AMBIENT
+    - ELECTRONIC
+    - DARK AMBIENT
+    - INDUSTRIAL
+    - COMPLEXTRO
+    - DRUM AND BASS
+    - ELECTRO
+  example: https://bandcamp.com/EmbeddedPlayer/album=1773075320/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: HADD_
+  tags:
+    - ELECTRONIC
+    - IDM
+    - EXPERIMENTAL
+    - JUNGLE
+    - DRUM AND BASS
+  example: https://bandcamp.com/EmbeddedPlayer/album=119965675/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: '{ELSEIF}'
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3519360638/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: JEREMY BLAKE
+  tags:
+    - ELECTRONIC
+    - ELECTRONICA
+    - TECHNO
+    - DOWNTEMPO
+  example: https://bandcamp.com/EmbeddedPlayer/album=1186754226/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FRIZK
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=2731329389/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: STOMACH BOOK
+  tags:
+    - ALTERNATIVE
+    - EMO
+    - AVANT POP
+    - NOISE POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=664076388/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DARYL DEE
+  tags:
+    - ROCK
+    - INDIE ROCK
+    - SYNTHPOP
+    - POWER POP
+    - PUNK
+    - BEDROOM ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=3399351995/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: WINTERCOFFEE
+  tags:
+    - ELECTRONIC
+    - TECHNO
+    - CHIPTUNE
+    - AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/track=2837025739/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BASSDOG
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=2855759103/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: EXIT MOUSE
+  tags:
+    - ALTERNATIVE
+    - INDIE ROCK
+    - FOLK ROCK
+    - TRIPHOP
+    - CHIPTUNE
+    - ELECTRONIC ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1011383630/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: THAT DAMN LEMUR
+  tags:
+    - ROCK
+    - METAL
+    - NU METAL
+    - ALT ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1854056343/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DJ WOOZIE
+  tags:
+    - RAP
+    - HIP-HOP
+    - BOOM BAP
+    - LOFI
+    - AFRO HOUSE
+    - JERSEY CLUB
+    - BALTIMORE CLUB
+  example: https://bandcamp.com/EmbeddedPlayer/album=2070051614/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SIDESWEPT BANGS
+  tags:
+    - FOLK
+    - INDIE FOLK
+    - BEDROOM FOLK
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=4050429966/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ALECS DYNO
+  tags:
+    - ALTERNATIVE
+    - POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3997172797/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MARU
+  tags:
+    - METAL
+    - PROGRESSIVE METAL
+    - BLACK METAL
+    - DOOM METAL
+    - JAZZ FUSION
+    - DARK AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/album=3078725419/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DUZZLED
+  tags:
+    - ELECTRONIC
+    - EDM
+    - DRUM AND BASS
+    - TECHNO
+    - FUTURE BASS
+    - DUBSTEP
+    - AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/album=3679672643/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: HI I'M CASE
+  tags:
+    - POP
+    - POP ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=690951613/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PATRICIA TAXXON
+  tags:
+    - ELECTRONIC
+    - IDM
+    - EXPERIMENTAL
+    - SYNTHWAVE
+    - AMBIENT
+    - INDIE POP
+    - DUB POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=4218130054/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: 'MAGE MASHER '
+  tags:
+    - (FKA NOKBIENT)
+  example: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2247045602&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
+- name: PER INK
+  tags:
+    - ROCK
+    - RAP
+    - HIP-HOP
+    - EDM
+    - METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=3574830078/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LEASHES
+  tags:
+    - ELECTRONIC
+    - DRUM AND BASS
+    - ELECTRONIC ROCK
+    - JUNGLE
+    - RAP
+  example: https://bandcamp.com/EmbeddedPlayer/track=2538152202/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: YOU ARE AN ANGEL
+  tags:
+    - ALTERNATIVE
+    - EMO
+    - EMO POP
+    - INDIE ROCK
+    - BEDROOM POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=581553480/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FOXSKY
+  tags:
+    - ELECTRONIC
+    - EDM
+    - WAVE
+    - TRAP
+    - JERSEY CLUB
+    - MOOMBAHTON
+  example: https://bandcamp.com/EmbeddedPlayer/album=4021326824/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=1454813149/transparent=true/
+- name: COWL
+  tags:
+    - ELECTRONIC
+    - E
+  example: https://bandcamp.com/EmbeddedPlayer/album=2462082897/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: TRDRT
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=1598279708/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: AGATE FLOW
+  tags:
+    - AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/album=1748753382/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MARTINI DOG
+  tags:
+    - NEOCLASSICAL
+    - AMBIENT
+  example: https://bandcamp.com/EmbeddedPlayer/album=3809530127/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MAILPUP
+  tags:
+    - ELECTRONIC
+    - HAPPY HARDCORE
+    - BREAKCORE
+    - SPEEDCORE
+    - NIGHTCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1590024823/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: IAN MARTYN
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=4085991693/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FXBRKR
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=61416270/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: KAIJU THE CAT
+  tags:
+    - POST ROCK
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/track=1451904289/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DIOPTASE
+  tags:
+    - METAL
+    - EXPERIMENTAL
+    - PROGRESSIVE METAL
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3743649496/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ADA ROOK
+  tags:
+    - ELECTRONIC
+    - METALCORE
+    - SPEEDCORE
+    - EXTRATONE
+    - SPLITTERCORE
+    - INDUSTRIAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=2041638276/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ESCAPE SATURN
+  tags:
+    - ROCK
+    - PROGRESSIVE ROCK
+    - METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=2890889042/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SUBURBAN DEATH MARCH
+  tags:
+    - ROCK
+    - ART ROCK
+    - PSYCHEDELIC ROCK
+    - ACID COUNTRY
+    - DOOM METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=3272221716/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: IDA DEERZ
+  tags:
+    - ELECTRONIC
+    - DIGITAL FUSION
+    - HYPERPOP
+    - BREAKBEAT
+    - DRUM AND BASS
+    - CHIPTUNE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1326476053/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: UNSORTED
+  tags:
+    - ELECTRONIC
+    - AMBIENT
+    - NOISE
+    - NOISECORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1639649504/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FLORALIA
+  tags:
+    - ROCK
+    - ART ROCK
+    - PROGRESSIVE ROCK
+    - PSYCHEDELIC ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=1820847236/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: OSVLD
+  tags:
+    - ELECTRONIC
+    - EDM
+    - COLOR BASS
+    - FUTURE BASS
+    - HOUSE
+    - MELODIC DUBSTEP
+    - TEAROUT
+    - RIDDIM
+  example: https://bandcamp.com/EmbeddedPlayer/album=4123306656/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FINAL MESSENGER
+  tags:
+    - ROCK
+    - INDIE ROCK
+    - INDIETRONICA
+    - NEW WAVE
+    - SYNTHPOP
+    - POST PUNK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2459820153/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: RYE FENNEC
+  tags:
+    - METAL
+    - PROGRESSIVE METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=1272245664/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SCHTEWEE
+  tags:
+    - ELECTRONIC
+    - EDM
+    - ELECTRONICA
+    - DRUM AND BASS
+    - DUBSTEP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3381977903/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FELIX THE COYOTE
+  tags:
+    - ORCHESTRAL
+  example: https://bandcamp.com/EmbeddedPlayer/track=3728065277/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FLATROOM !!
+  tags:
+    - ELECTRONIC
+    - HYPERPOP
+    - ELECTROPOP
+    - SYNTHPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2748463889/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: THE MOO.D
+  tags:
+    - ALTERNATIVE
+    - INDIE POP
+    - INDIE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=3516137831/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: KHALIBER
+  tags:
+    - ELECTRONIC
+    - EDM
+    - TEAROUT
+    - DUBSTEP
+    - HYBRID TRAP
+    - HOUSE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2913833906/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MEIKUREY
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=2251604909/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: BAGEL FANCLUB
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=3843402935/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MICHAEL CERA PALIN
+  tags:
+    - EMO
+    - MIDWEST EMO
+    - INDIE ROCK
+    - ALT ROCK
+    - INDIE PUNK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2704960368/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: PONY BOY
+  tags:
+    - ELECTRONIC
+    - EDM
+    - HOUSE
+    - TECHNO
+    - DRUM AND BASS
+  example: https://bandcamp.com/EmbeddedPlayer/album=3646182606/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SPRIT
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=4055540835/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SKUNK SURFEIT
+  tags:
+    - ALTERNATIVE
+    - INDUSTRIAL
+    - METAL
+    - RAP METAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=4220990993/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ARTIFAXX
+  tags:
+    - ELECTRONIC
+    - EDM
+    - HARDSTYLE
+    - SYNTHWAVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=938132186/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: ODAE
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=255684128/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: NIOMI
+  tags:
+    - ELECTRONIC
+    - ALTERNATIVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=387595690/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SILLY RABBIT ORCHESTRA
+  tags:
+    - POP
+    - ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2645525647/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: NAPCAST
+  tags:
+    - ELECTRONIC
+    - DIGITAL FUSION
+  example: https://bandcamp.com/EmbeddedPlayer/album=2505486879/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LOCAL NOTHING
+  tags:
+    - INDIE ROCK
+    - SLACKER ROCK
+    - MIDWEST EMO
+    - INDIE FOLK
+    - EXPERIMENTAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=2649060684/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: NOBONOKO
+  tags:
+    - ELECTRONIC
+    - LOUNGE
+    - SHIBUYA-KEI
+    - PICOPOP
+    - JAZZ
+  example: https://bandcamp.com/EmbeddedPlayer/album=708339886/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DILUKHA
+  tags:
+    - ALTERNATIVE
+    - SALSA FUSION
+    - FOLK ROCK
+    - JAZZ FUSION
+    - LATIN JAZZ
+    - ART POP
+    - COMPLEXTRO
+  example: https://bandcamp.com/EmbeddedPlayer/album=160320803/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MAGFOXX
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=1150273082/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: NELLATIVE
+  tags:
+    - ELECTRONIC
+    - EDM
+    - DIGITAL FUSION
+  example: https://bandcamp.com/EmbeddedPlayer/album=1280707368/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LILITHPAD
+  tags:
+    - ELECTRONIC
+    - EDM
+  example: https://bandcamp.com/EmbeddedPlayer/album=3739261642/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LUMARIA
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=257983230/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: RESONANT INTERLOPER
+  tags:
+    - E
+  example: https://bandcamp.com/EmbeddedPlayer/album=3193997352/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: NARPY
+  tags:
+    - LOFI
+    - CHILLHOP
+    - BEDROOM POP
+    - INDIE POP
+    - ALTERNATIVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=442173921/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SOPHIAAAAHJKL;8901
+  tags:
+    - E
+  example: https://bandcamp.com/EmbeddedPlayer/album=1141646437/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DAISY FAWN
+  tags:
+    - ELECTRONIC
+  example: https://bandcamp.com/EmbeddedPlayer/album=1703034470/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: IVYCOMB
+  tags:
+    - ALTERNATIVE
+    - ALT POP
+    - INDIE POP
+    - ELECTRONIC
+    - ELECTROPOP
+  example: https://bandcamp.com/EmbeddedPlayer/album=420937599/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: HOP-SKIP & THE CHEWTOYS
+  tags:
+    - INDIE ROCK
+    - FOLK
+    - DOWNTEMPO
+    - CHILLOUT
+    - ROCK
+    - POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=608937126/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: TDSTR
+  tags:
+    - ELECTRONIC
+    - AMBIENT
+    - SLUSHWAVE
+    - DOWNTEMPO
+    - CHILLOUT
+    - MINIMAL DRUM AND BASS
+  example: https://bandcamp.com/EmbeddedPlayer/album=3098538767/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: A.J. VEGA
+  tags:
+    - SLACKER ROCK
+    - INDIE ROCK
+    - LOFI ROCK
+    - NOISE POP
+    - JANGLE POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=2815930239/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: WHSPRS
+  tags:
+    - POP PUNK
+    - EMO
+    - INDIE ROCK
+    - ALT ROCK
+    - POP ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=3703192505/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MIDI BUNNY
+  tags:
+    - EMO
+    - POP
+    - EMO POP
+    - NOISE POP
+    - POP PUNK
+    - POWER POP
+    - INDIE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=794688538/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: NOVOCANINE
+  tags:
+    - ELECTRONIC
+    - EDM
+    - DRUM AND BASS
+    - DUBSTEP
+    - UKG
+  example: https://bandcamp.com/EmbeddedPlayer/track=1664991685/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: STAR DRAGON
+  tags:
+    - ALTERNATIVE
+    - ALTERNATIVE POP
+    - ALT ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/track=697080024/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DOWNINGLY
+  tags:
+    - ALTERNATIVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=4269946973/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
