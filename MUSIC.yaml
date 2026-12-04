@@ -1,5 +1,7 @@
 # ok since all the data on the site was all uppercase I'm gonna just
-# force everything to uppercase on the website
+# force everything to uppercase on the website.
+# scraped from https://sites.google.com/view/furrymusicindex/?pli=1&authuser=0 on Fri Dec 4
+# Completely put together by https://bsky.app/profile/hyenablood.yeen.world
 - name: JUNE LALONDE
   tags:
     - ALT ROCK
