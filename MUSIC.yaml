@@ -1,7 +1,10 @@
 # ok since all the data on the site was all uppercase I'm gonna just
 # force everything to uppercase on the website.
 # scraped from https://sites.google.com/view/furrymusicindex/?pli=1&authuser=0 on Fri Dec 4
-# Completely put together by https://bsky.app/profile/hyenablood.yeen.world
+# Completely put together by https://bsky.app/profile/hyenablood.yeen.world.
+
+# scraped using the following js inspector snippet on a copy of Chrome running with web security disabled.
+# JSON.stringify([...document.querySelectorAll('section.yaqOZd')].filter(s => ![...s.classList].includes("WxWicb")).map(s => [s, [s.querySelector('span.jgG6ef'), s.querySelectorAll('span.C9DxTc')[1], s.querySelector('iframe')]]).filter(t => t[1].every(e => !!e)).map(t => t[1]).map(t => [t[0].innerText, t[1].innerText.split(",").map(s => s.trim()).filter(s => !!s), t[2].contentWindow.document.querySelector('iframe').contentWindow.document.querySelector('iframe').contentWindow.document.querySelector('iframe')]).map(t => ({name: t[0], tags: t[1], style: t[2].getAttribute('style'), example: t[2].src})))
 - name: JUNE LALONDE
   tags:
     - ALT ROCK
