@@ -58,7 +58,7 @@
 	</div>
 {/snippet}
 
-<div class="flex w-full flex-col" use:lazy>
+<div class="flex w-full flex-col my-8" use:lazy>
 	{#if placeholder}
 		<div class="relative mb-4 flex h-30 w-32 items-center pl-16">
 			{@render loader(false)}
@@ -77,7 +77,7 @@
 	<div class="mb-4 text-2xl font-bold uppercase">
 		{entry.name}
 	</div>
-	<div class="mb-8 text-xl uppercase">
+	<div class="text-xl uppercase">
 		{entry.tags.join(', ')}
 	</div>
 </div>
